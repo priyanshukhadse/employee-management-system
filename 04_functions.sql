@@ -29,14 +29,3 @@ begin
 end //
 delimiter ;
 
--- delimiter //
--- create function calcExp(hdate date)
--- returns int
--- deterministic
--- begin
--- 	declare vexp int;
--- 	set vexp=timestampdiff(year,hdate,curdate());
--- 	return vexp;
--- end //
--- delimiter ;
-
